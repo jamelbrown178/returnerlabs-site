@@ -69,18 +69,28 @@
   <section id="privacy">
     <h2>Privacy Policy</h2>
     <p class="meta">
-      Last updated: July 24, 2026<br>
+      Last updated: December 7, 2026<br>
       Contact: <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a>
     </p>
 
     <div class="short">
       <p><strong>The short version:</strong> Returner has no account, no ads, and no
       tracking. Everything you record — what you're quitting, your check-ins, your
-      notes — stays on your phone and is never sent anywhere. The one exception: if
-      the app crashes, an anonymous crash report is sent so the bug can be fixed. It
-      contains technical details only, never your recovery data, and is never linked
-      to you.</p>
+      notes — stays on your phone and never reaches us. Two small things leave the
+      app on their own, and neither carries your recovery data: an anonymous crash
+      report if the app crashes, and a random install number when the app checks for
+      updates. And like any iPhone app's data, Returner's is part of your phone's own
+      iCloud backup if you have that turned on.</p>
     </div>
+
+    <p class="meta"><strong>What changed on December 7, 2026:</strong> this page now
+    names two things it should have said sooner. Each time Returner opens, it checks
+    for app updates, and that check carries a random install number (see
+    <a href="#app-updates">App updates</a>). And your iPhone's own iCloud backup
+    includes Returner's data, as it does for any app (see
+    <a href="#backup">Your phone's backup</a>). It also now covers an ally's phone
+    number and the 988 crisis line. How your recovery data is handled has not
+    changed: it still never reaches us.</p>
 
     <p class="meta"><strong>What changed on July 24, 2026:</strong> earlier versions
     of this policy said Returner made no network calls and used no telemetry SDK of
@@ -92,9 +102,11 @@
     <h3>What Returner stores, and where</h3>
     <p>Returner keeps your recovery profile (what you're quitting and since
     when), your daily check-ins, quest and milestone history, notes, savings
-    tally, and settings in a local database inside the app's private storage on
-    your device. This data never leaves your device unless you export it
-    yourself.</p>
+    tally, settings, and the name and phone number of an ally if you save one,
+    in a local database inside the app's private storage on your device. This
+    data never reaches us. A copy leaves your device only in two ways you
+    control: a file you export yourself, and your phone's own backup (see
+    <a href="#backup">Your phone's backup</a>).</p>
     <p>We cannot see it, and neither can anyone else with access to our
     systems — because it is never on our systems. What you're working to
     change is nobody's business but yours; the app is built so it can't become
@@ -107,10 +119,12 @@
       you use the app, which features you touch, or what you're quitting.</li>
       <li>No advertising, no ad identifiers, no tracking across apps or websites.</li>
       <li>No selling or sharing of personal data — there is nothing to sell.</li>
-      <li>No cloud sync or server backups of your data.</li>
-      <li>No network calls in normal use. The only data that ever leaves your phone
-      without you pressing a button is an anonymous crash report, and only if
-      something actually breaks.</li>
+      <li>No cloud sync, and no backups on our servers. (Your phone's own iCloud
+      backup is Apple's and yours; see <a href="#backup">Your phone's backup</a>.)</li>
+      <li>Very little network traffic. Without you pressing a button, only two things
+      ever leave the app: the update check each time it opens, with a random install
+      number (see <a href="#app-updates">App updates</a>), and an anonymous crash
+      report, only if something actually breaks.</li>
     </ul>
 
     <h3>Export — data you choose to move</h3>
@@ -122,8 +136,8 @@
     <h3 id="crash-reports">Crash reports</h3>
     <p>If Returner crashes or hits a serious error, an anonymous crash report is sent
     to <a href="https://sentry.io/privacy/">Sentry</a>, an error-monitoring service, so
-    the bug can be found and fixed. This is the only data Returner sends off your
-    device on its own.</p>
+    the bug can be found and fixed. Apart from the update check below, this is the
+    only data Returner sends off your device on its own.</p>
     <p>A crash report contains technical information only: the error message, the
     location in our code that failed, your device model, and your operating-system and
     app version. It does <em>not</em> contain your name, your email, or any of your
@@ -132,8 +146,8 @@
     your device ID or advertising ID and cannot be used to identify you. We never
     attach your identity to it, and it is never used for advertising or tracking.</p>
     <p>On the App Store, this appears on Returner's privacy label as
-    <strong>"Diagnostics — Crash Data — Not Linked to You — Not Used to Track
-    You."</strong> That is the whole label; nothing else is declared.</p>
+    <strong>"Diagnostics — Crash Data"</strong>, under "Data Not Linked to You". The
+    update check below is the label's only other line.</p>
     <p>Why we added it: Returner is built with React Native, and Apple's own crash
     reporting cannot see errors that happen in the app's JavaScript layer. A release
     in July 2026 crashed on launch for some testers while Apple's tools reported no
@@ -142,18 +156,44 @@
     fixed in hours instead of weeks. We judged that a better deal for you than an app
     that silently breaks.</p>
 
+    <h3 id="app-updates">App updates</h3>
+    <p>Returner can receive fixes between App Store releases. Each time it opens, it
+    asks Expo (the service that delivers these updates, run by 650 Industries, Inc.)
+    whether newer app code is available, and downloads it if so. That request carries
+    technical details only: the app's version, your platform, and a random install
+    number that the update system creates the first time the app runs. The number is
+    not your device's ID or advertising ID, it is not tied to your name or to anything
+    you record, and it is used only to deliver updates. Expo's handling of the request
+    is covered by <a href="https://expo.dev/privacy">Expo's privacy policy</a>.</p>
+    <p>On the App Store this appears as <strong>"Identifiers — Device ID"</strong>,
+    under "Data Not Linked to You", used for App Functionality. Why we use it: a broken
+    release can be fixed in hours, without waiting days for an App Store review.</p>
+
+    <h3 id="backup">Your phone's backup</h3>
+    <p>If iCloud Backup is on for your iPhone, Apple includes Returner's data in that
+    backup, the same as for your other apps. The backup belongs to your Apple account
+    and is protected by Apple; we cannot read it. It is what lets a new or restored
+    iPhone bring your progress back. If you would rather leave Returner out, switch it
+    off in your iPhone's iCloud Backup settings, where each app can be turned off on
+    its own.</p>
+
     <h3>Notifications</h3>
     <p>Reminders are optional and scheduled locally on your device — no push
     servers are involved. Their wording never includes what you're quitting.</p>
 
     <h3>The ally message</h3>
-    <p>If you choose to tell an accountability ally about a milestone, Returner
-    only pre-fills a message and hands it to your device's share sheet. You
-    pick the app and the recipient; nothing is sent by Returner itself.</p>
+    <p>If you name an accountability ally in Settings, their name, and their phone
+    number if you add one, are stored on your phone with the rest of your data; they
+    never reach us. When you choose to tell your ally about a milestone, Returner
+    opens your Messages app addressed to them with a pre-filled note (with no number
+    saved, your phone's share sheet instead). You read it and press send yourself;
+    nothing is sent by Returner.</p>
 
-    <h3>Crisis line</h3>
-    <p>The SAMHSA Helpline link opens your phone's dialer. That's all it
-    does — no data is attached, and Returner never knows whether you called.</p>
+    <h3>Crisis lines</h3>
+    <p>The helpline links (the SAMHSA National Helpline, the quitline on nicotine
+    tracks, and the 988 Suicide &amp; Crisis Lifeline) open your phone's dialer, and
+    "Outside the US?" opens findahelpline.com in your browser. That is all they do:
+    no data is attached, and Returner never knows whether you called.</p>
 
     <h3>App lock and biometrics</h3>
     <p>The optional App Lock uses your device's Face ID, Touch ID, or passcode
@@ -171,9 +211,9 @@
     <h3>Health information</h3>
     <p>Your substance choice, check-ins, Body Check answers, and notes are
     sensitive health-adjacent information — which is exactly why the app is
-    built local-first. They are stored only on your device and are never
-    transmitted, including in crash reports, which carry technical details
-    about our code and never your content. Returner is a motivational
+    built local-first. They stay on your device (and in its own backup) and
+    never reach us: not in crash reports, which carry technical details about
+    our code and never your content, and not in the update check. Returner is a motivational
     tool providing general wellness information; it is not medical advice,
     medical treatment, or a medical device.</p>
 
@@ -181,8 +221,11 @@
     <p>Returner is intended for adults and is not directed at children.</p>
 
     <h3>Data deletion</h3>
-    <p>Deleting your track, or uninstalling the app, erases the data
-    permanently on-device. There is nothing to delete anywhere else.</p>
+    <p>Deleting your data in Settings, or uninstalling the app, erases it from
+    your phone. We hold no copy, so there is nothing to delete on our side.
+    Copies you control follow your own settings: a file you exported stays
+    wherever you put it, and older iCloud backups keep their copy until they
+    are replaced or you delete them in your iPhone's settings.</p>
 
     <h3>Changes</h3>
     <p>If a future version of Returner ever changes what happens with your
@@ -197,7 +240,8 @@
     <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a> and
     a human will read it.</p>
     <p>If you are in crisis, the SAMHSA National Helpline is 1-800-662-4357,
-    free and confidential, 24/7.</p>
+    free and confidential, 24/7. If you are thinking about suicide, call or
+    text 988 (in the US).</p>
   </section>
 
   <footer>
