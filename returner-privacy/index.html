@@ -63,13 +63,13 @@
   <header>
     <a href="/">&larr; Returner Labs LLC</a>
     <h1>Returner</h1>
-    <p class="tagline">Privacy policy &amp; support</p>
+    <p class="tagline">Privacy policy &amp; support for the app listed on the App Store as Returner Recovery</p>
   </header>
 
   <section id="privacy">
     <h2>Privacy Policy</h2>
     <p class="meta">
-      Last updated: December 7, 2026<br>
+      Last updated: December 12, 2026<br>
       Contact: <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a>
     </p>
 
@@ -82,6 +82,13 @@
       updates. And like any iPhone app's data, Returner's is part of your phone's own
       iCloud backup if you have that turned on.</p>
     </div>
+
+    <p class="meta"><strong>What changed on December 12, 2026:</strong> you can now turn
+    crash reports off in Settings. This page now also says who handles the two kinds of
+    data that leave the app and how long they keep it (see
+    <a href="#who">Who handles this data</a>), and it lists everything the update check
+    carries. The section about purchases is gone, because this version sells nothing.
+    How your recovery data is handled has not changed: it still never reaches us.</p>
 
     <p class="meta"><strong>What changed on December 7, 2026:</strong> this page now
     names two things it should have said sooner. Each time Returner opens, it checks
@@ -142,12 +149,16 @@
     location in our code that failed, your device model, and your operating-system and
     app version. It does <em>not</em> contain your name, your email, or any of your
     recovery data — not what you're quitting, not your check-ins, notes, milestones,
-    savings, or history. Sentry assigns a random installation identifier that is not
+    savings, or history — and it carries no record of which screens you opened before
+    the crash. Sentry assigns a random installation identifier that is not
     your device ID or advertising ID and cannot be used to identify you. We never
     attach your identity to it, and it is never used for advertising or tracking.</p>
+    <p>You can turn crash reports off at any time in Settings, with the switch
+    <strong>Send anonymous crash reports</strong>. Off means the reporting service does
+    not start at all, and nothing already waiting is sent.</p>
     <p>On the App Store, this appears on Returner's privacy label as
     <strong>"Diagnostics — Crash Data"</strong>, under "Data Not Linked to You". The
-    update check below is the label's only other line.</p>
+    update check below is the only other thing on the label.</p>
     <p>Why we added it: Returner is built with React Native, and Apple's own crash
     reporting cannot see errors that happen in the app's JavaScript layer. A release
     in July 2026 crashed on launch for some testers while Apple's tools reported no
@@ -160,14 +171,29 @@
     <p>Returner can receive fixes between App Store releases. Each time it opens, it
     asks Expo (the service that delivers these updates, run by 650 Industries, Inc.)
     whether newer app code is available, and downloads it if so. That request carries
-    technical details only: the app's version, your platform, and a random install
-    number that the update system creates the first time the app runs. The number is
-    not your device's ID or advertising ID, it is not tied to your name or to anything
-    you record, and it is used only to deliver updates. Expo's handling of the request
+    technical details only: your platform, the app's version and which update it is
+    running, any update that failed to start, a random install number that the update
+    system creates the first time the app runs, and, if the app failed while starting
+    up, a short technical description of that error. The number is not your device's ID
+    or advertising ID, and it is not tied to your name or to anything you record. Expo
+    uses it to deliver updates and to count how many installs are running each one.
+    Expo's handling of the request
     is covered by <a href="https://expo.dev/privacy">Expo's privacy policy</a>.</p>
-    <p>On the App Store this appears as <strong>"Identifiers — Device ID"</strong>,
-    under "Data Not Linked to You", used for App Functionality. Why we use it: a broken
-    release can be fixed in hours, without waiting days for an App Store review.</p>
+    <p>On the App Store this appears as <strong>"Identifiers — Device ID"</strong> and
+    <strong>"Diagnostics — Other Diagnostic Data"</strong>, under "Data Not Linked to
+    You". Why we use it: a broken release can be fixed in hours, without waiting days for
+    an App Store review.</p>
+
+    <h3 id="who">Who handles this data, and for how long</h3>
+    <p>Two companies receive it, and neither gets anything you record. Sentry receives
+    crash reports and keeps them for at most 90 days. Expo receives update checks and
+    keeps them only as long as it needs them to run its service. Their terms also let
+    them use technical data like this to improve their own services, in a form that
+    doesn't identify anyone. Both protect it at least as well as this page describes.</p>
+    <p>To stop crash reports, turn them off in Settings. To have crash data deleted
+    sooner, email <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a>
+    and tell us roughly when the crash happened: the reports are anonymous, so that is
+    how we can find yours.</p>
 
     <h3 id="backup">Your phone's backup</h3>
     <p>If iCloud Backup is on for your iPhone, Apple includes Returner's data in that
@@ -202,12 +228,6 @@
     never sees, stores, or transmits biometric information. App Lock is free —
     privacy is not a premium feature.</p>
 
-    <h3>Purchases (if Returner Plus is available in your version)</h3>
-    <p>Purchases are processed by Apple's App Store or Google Play. We receive
-    no payment details, no card numbers, and no billing identity — only the
-    store's anonymous confirmation that the purchase is valid, which is
-    checked on-device.</p>
-
     <h3>Health information</h3>
     <p>Your substance choice, check-ins, Body Check answers, and notes are
     sensitive health-adjacent information — which is exactly why the app is
@@ -222,7 +242,8 @@
 
     <h3>Data deletion</h3>
     <p>Deleting your data in Settings, or uninstalling the app, erases it from
-    your phone. We hold no copy, so there is nothing to delete on our side.
+    your phone, including the temporary copies the app makes while exporting or
+    importing a backup. We hold no copy, so there is nothing to delete on our side.
     Copies you control follow your own settings: a file you exported stays
     wherever you put it, and older iCloud backups keep their copy until they
     are replaced or you delete them in your iPhone's settings.</p>
