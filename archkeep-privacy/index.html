@@ -1,173 +1,106 @@
 <!doctype html>
+<!-- Made by scripts/build-privacy-page.ts from lib/privacyPolicy.ts. Change it there. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- This page exists to satisfy the stores' privacy-policy and support URL
-     requirements, not to be found. It links to no other app. -->
 <meta name="robots" content="noindex">
-<title>Archkeep — Privacy &amp; Support</title>
+<title>Archkeep: Privacy &amp; Support</title>
 <style>
-  :root {
-    --ink: #1c1a17;
-    --ink-dim: #57534c;
-    --bg: #fbfaf7;
-    --rule: #e5e1da;
-    --accent: #7a5c2e;
-    --mark: #f6efdf;
-  }
+  :root { --ink: #1c1a17; --ink-dim: #57534c; --bg: #fbfaf7; --rule: #e5e1da; --accent: #7a5c2e; --mark: #f6efdf; }
   @media (prefers-color-scheme: dark) {
-    :root {
-      --ink: #ece6d8;
-      --ink-dim: #a7a091;
-      --bg: #0e1116;
-      --rule: #2b2f36;
-      --accent: #d6b987;
-      --mark: #1a1d22;
-    }
+    :root { --ink: #ece6d8; --ink-dim: #a7a091; --bg: #0e1116; --rule: #2b2f36; --accent: #d6b987; --mark: #1a1d22; }
   }
   * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font: 17px/1.65 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-  }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
   main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
   header { border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; margin-bottom: 2rem; }
   h1 { font-size: 1.9rem; margin: 0 0 .25rem; letter-spacing: -0.01em; }
-  .tagline { color: var(--ink-dim); margin: 0; }
-  h2 {
-    font-size: 1.3rem; margin: 2.25rem 0 .5rem; color: var(--accent);
-    border-bottom: 1px solid var(--rule); padding-bottom: .35rem;
-  }
+  h2 { font-size: 1.3rem; margin: 2.25rem 0 .5rem; color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: .35rem; }
   h3 { font-size: 1.02rem; margin: 1.5rem 0 .3rem; }
   p { margin: .5rem 0; }
   ul { padding-left: 1.2rem; margin: .5rem 0; }
   li { margin: .3rem 0; }
-  .short {
-    border: 1px solid var(--rule); border-radius: 8px;
-    background: var(--mark); padding: 1rem 1.25rem; margin: 1.25rem 0;
-  }
-  .short p { margin: 0; }
-  .meta { color: var(--ink-dim); font-size: .95rem; }
-  a { color: var(--accent); }
-  footer {
-    margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
-    color: var(--ink-dim); font-size: .9rem;
-  }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  .short { border: 1px solid var(--rule); border-radius: 8px; background: var(--mark); padding: 1rem 1.25rem; margin: 1.25rem 0; }
+  .dim { color: var(--ink-dim); }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--ink-dim); font-size: .95rem; }
 </style>
 </head>
 <body>
 <main>
   <header>
     <h1>Archkeep</h1>
-    <p class="tagline">Privacy policy &amp; support</p>
+    <p class="dim">Privacy policy &amp; support</p>
   </header>
 
   <section id="privacy">
     <h2>Privacy Policy</h2>
-    <p class="meta">
-      Last updated: December 23, 2026<br>
-      Contact: <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a>
-    </p>
-
-    <div class="short">
-      <p><strong>The short version:</strong> Archkeep has no account, no ads, and no
-      tracking. Everything you record is kept on your phone, and none of it is ever
-      sent to us. Like any iPhone app's data, it is part of your phone's own iCloud
-      backup if you have that turned on.</p>
-    </div>
+    <p class="dim">Last updated: December 25, 2026<br>Contact: <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a></p>
+    <div class="short"><strong>The short version:</strong> Archkeep has no account, no ads, and no tracking. Everything you record is kept on your phone, and none of it is ever sent to us. Like any iPhone app’s data, it is part of your phone’s own iCloud backup if you have that turned on.</div>
 
     <h3>What Archkeep stores</h3>
-    <p>Archkeep keeps these on your phone, in the app's own private storage:</p>
+    <p>Archkeep keeps these on your phone, in the app’s own private storage:</p>
     <ul>
       <li>the goals you choose</li>
       <li>your answers to the health questions at the start</li>
+      <li>your answers to the private question at some milestones, if you give any</li>
       <li>your training history and progress</li>
       <li>your settings, including any reminder text you write</li>
     </ul>
-    <p>We can't see any of it, because it never reaches us.</p>
+    <p>We can’t see any of it, because it never reaches us.</p>
 
-    <h3>What Archkeep does <em>not</em> do</h3>
+    <h3>What Archkeep does not do</h3>
     <ul>
       <li>It has no account or sign-up, and never asks for your name or email.</li>
       <li>It has no ads, and does not track you across apps or websites.</li>
       <li>It does not report how you use it to us or to anyone else.</li>
-      <li>We don't sell or share your data. We don't have it.</li>
+      <li>We don’t sell or share your data. We don’t have it.</li>
     </ul>
 
-    <h3 id="backup">Your phone's backup</h3>
-    <p>If iCloud Backup is on, Apple includes Archkeep's data in your phone's backup,
-    as it does for your other apps. The same goes for a backup you make to a
-    computer. Those backups are yours. We have no access to them. You can turn iCloud
-    Backup off for Archkeep in your iPhone's Settings, under your name, then iCloud.</p>
+    <h3>Your phone’s backup</h3>
+    <p>If iCloud Backup is on, Apple includes Archkeep’s data in your phone’s backup, as it does for your other apps. The same goes for a backup you make to a computer. Those backups are yours. We have no access to them.</p>
+    <p>To leave Archkeep out of iCloud Backup, open your iPhone’s Settings, tap your name, then iCloud. Tap Storage (or Manage Account Storage), then Backups, then this phone, and turn Archkeep off. If you do, a new phone won’t have your history unless you export it first.</p>
 
     <h3>Saving a copy yourself</h3>
-    <p>In Archkeep's Settings, <strong>Export data</strong> saves your history as a
-    file, and you choose where it goes. The file includes your health answers and is
-    not locked, so keep it somewhere private. <strong>Import data</strong> brings it
-    back.</p>
+    <p>In Archkeep’s Settings, “Export data” saves your history as a file, and you choose where it goes. The file includes your health answers and is not locked, so keep it somewhere private. “Import data” brings it back.</p>
 
     <h3>Reminders and the Home Screen widget</h3>
-    <p>Reminders are off until you turn them on, and your phone schedules them itself.
-    Their wording is discreet by default. If you add the widget, it shows your arch and
-    simple progress. It never says what the app is for.</p>
+    <p>Reminders are off until you turn them on, and your phone schedules them itself. Their wording is discreet by default. If you add the widget, it shows your arch and simple progress. It never says what the app is for.</p>
 
     <h3>App lock</h3>
-    <p>If you turn on app lock, your phone does the Face ID, Touch ID, or passcode
-    check. Archkeep is only told whether it passed.</p>
+    <p>If you turn on app lock, your phone does the Face ID, Touch ID, or passcode check. Archkeep is only told whether it passed.</p>
 
     <h3>Deleting your data</h3>
-    <p>In Archkeep's Settings, <strong>Reset character</strong> erases your goals, health
-    answers, history, and progress from the app. Deleting the app removes its data from
-    your phone. Older phone backups, and any files you exported, stay until you delete
-    them.</p>
+    <p>In Archkeep’s Settings, “Reset character” erases your goals, health answers, history, and progress from the app. Deleting the app removes its data from your phone. Older phone backups, and any files you exported, stay until you delete them.</p>
 
     <h3>What Apple tells us</h3>
-    <p>Apple shows app makers totals, such as how many times an app was downloaded. If
-    you chose to share analytics with app developers in your iPhone's Settings, Apple
-    may also pass on crash and usage reports. These don't identify you and never
-    include what you record in Archkeep.</p>
+    <p>Apple shows app makers totals, such as how many times an app was downloaded. If you chose to share analytics with app developers in your iPhone’s Settings, Apple may also pass on crash and usage reports. These don’t identify you and never include what you record in Archkeep.</p>
 
-    <h3 id="test">Test versions</h3>
-    <p>This part is only for people testing Archkeep through TestFlight. Test versions
-    check for updates when they open. That check goes to Expo, the service that
-    delivers them, and carries technical details: a random install number, your
-    platform, the app's version, and a short error description if an update failed to
-    start. It never includes what you record. Expo's handling of it is covered by
-    <a href="https://expo.dev/privacy">Expo's privacy policy</a>. Apple also sends us
-    test crash reports and any feedback you choose to send. The App Store version does
-    not make this check.</p>
+    <h3>Test versions</h3>
+    <p>This part is only for people testing Archkeep through TestFlight. A test version says “test build” at the foot of Settings, and it checks for updates when it opens. That check goes to Expo, the service that delivers them. Like any connection it shows them your phone’s internet address, and it carries a random install number, your platform, the app’s version, and a short error description if an update failed to start. It never includes what you record. Expo’s own privacy policy, at expo.dev/privacy, covers how they handle it.</p>
+    <p>Apple also sends us test crash reports and any feedback you choose to send. The App Store version does not make this check.</p>
 
     <h3>If you email us</h3>
-    <p>We use your address and message only to answer you. Ask us to delete them and
-    we will.</p>
+    <p>We use your address and message only to answer you. Ask us to delete them and we will.</p>
 
     <h3>Health information</h3>
-    <p>Archkeep offers general fitness and wellness information. It is not medical
-    advice, and it is not a medical device.</p>
+    <p>Archkeep offers general fitness and wellness information. It is not medical advice, and it is not a medical device.</p>
 
     <h3>Age</h3>
     <p>Archkeep is made for adults. It is not meant for children.</p>
 
     <h3>Changes</h3>
-    <p>If Archkeep ever starts handling your data differently, we will update this page
-    before that version comes out, and say what changed at the top.</p>
+    <p>If Archkeep ever starts handling your data differently, we will update this page before that version comes out, and say what changed at the top.</p>
   </section>
 
   <section id="support">
     <h2>Support</h2>
-    <p>Questions, problems, or feedback? Email
-    <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a>.</p>
-    <p>If training causes pain, stop. If you have symptoms that worry you, see a doctor
-    or a pelvic floor physiotherapist. The app's Settings has a page called
-    <strong>When to see a doctor</strong> that can help you decide.</p>
+    <p>Questions, problems, or feedback? Email <a href="mailto:contact@returnerlabs.com">contact@returnerlabs.com</a>.</p>
+    <p>If training causes pain, stop. If you have symptoms that worry you, see a doctor or a pelvic floor physiotherapist. The app’s Settings has a page called “When to see a doctor” that can help you decide.</p>
   </section>
 
-  <footer>
-    <p>Archkeep is published by Returner Labs LLC.</p>
-  </footer>
+  <footer>Archkeep is published by Returner Labs LLC.</footer>
 </main>
 </body>
 </html>
